@@ -1,0 +1,1 @@
+alter table topicos change column fechaDeCreacion fecha_de_creacion datetime;
